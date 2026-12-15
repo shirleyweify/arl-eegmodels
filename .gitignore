@@ -1,0 +1,99 @@
+# OS files
+**/.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Distribution / packaging
+*.whl
+*.tar.gz
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+.pyre/
+
+# Deep learning / ML
+# *.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.pb
+*.onnx
+wandb/
+mlruns/
+lightning_logs/
+runs/
+outputs/
+checkpoints/
+
+# Data files (large datasets)
+# *.csv
+*.tsv
+*.npy
+*.npz
+*.parquet
+*.feather
+data/raw/
+data/processed/
+
+# Logs
+*.log
+logs/
+log/
+
+# Secrets / Config
+.env
+.env.*
+!.env.example
+secrets.yaml
+secrets.json
+config/local*.yaml
+
+# Node (if any frontend tooling)
+node_modules/
+npm-debug.log*
+yarn-error.log*
